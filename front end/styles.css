@@ -1,0 +1,76 @@
+/* General Styles */
+body {
+    font-family: 'Arial', sans-serif;
+    background-image: url("C:\Users\User\Downloads\Thriving Farm Fields.jpg"); /* Add the path to your farm image */
+    background-size: cover; /* Cover the entire background */
+    background-position: center; /* Center the background image */
+    background-repeat: no-repeat; /* Prevent repeating the background */
+    color: #333;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+    opacity: 0.9; /* Slightly transparent for better text visibility */
+}
+
+/* Header Styles */
+h1 {
+    color: #4CAF50;  /* Green */
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: #333;
+    margin-top: 20px;
+    font-size: 1.8em;
+}
+
+/* Input Styles */
+input[type="file"],
+input[type="text"] {
+    width: 300px;
+    padding: 12px;
+    margin: 10px 0;
+    border: 2px solid #4CAF50;
+    border-radius: 5px;
+    font-size: 1em;
+}
+
+/* Button Styles */
+button {
+    background-color: #4CAF50;  /* Green */
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.2em;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #45a049;  /* Darker Green */
+}
+
+/* Result Display */
+#result {
+    margin-top: 20px;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: rgba(255, 255, 255, 0.9); /* Semi-transparent white */
+    display: inline-block;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    input[type="file"],
+    input[type="text"] {
+        width: 90%;
+    }
+
+    button {
+        width: 90%;
+    }
+}
